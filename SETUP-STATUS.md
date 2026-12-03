@@ -8,7 +8,7 @@
 | # | 技能 | 狀態 |
 |---|------|------|
 | 1 | 00-env-setup | ✅ |
-| 2 | 01-notebooklm | 🟡 技能已裝／待 Google 登入 |
+| 2 | 01-notebooklm | ✅ 完成（登入 + 建立/刪除測試） |
 | 3 | 02-github | ✅ 完成（Pages 驗證通過） |
 | 4 | 03-obsidian | ✅ 完成（vault + MCP） |
 | 5 | 04-second-brain | ✅ 完成 |
@@ -31,7 +31,7 @@
 - 每週知識重整排程：每週日 09:17（`aut_23c5243aa001c1xhdfoz3GJYUL`）
 - 工作模式：`C:\Users\Daniel.Chou\Documents\my-classroom-tools`
   - repo：https://github.com/danielchou0103-svg/my-classroom-tools（public, main）
-  - 測試 Pages：https://danielchou0103-svg.github.io/github-test/
+  - GitHub Pages 已驗證（測試 repo `github-test` 驗證後已刪除）
 - Firebase：`my-teaching-tools-49aca`
   - Firestore 已啟用（asia-east1）
   - `firestore.rules` 白名單規則已部署（`wordcloud_words` 公開，其餘禁止）
@@ -41,8 +41,6 @@
 
 ## 待完成（需手動）
 
-1. Google 登入（PowerShell 執行 `nlm login`）
-2. Gemini API Key（https://aistudio.google.com/apikey）
-3. OpenAI API Key（生圖，需儲值 US$5 + 組織驗證）
-4. 安裝 Obsidian 桌面版（可選）
-5. 決定 github-test 測試 repo 保留或刪除
+1. Gemini API Key（https://aistudio.google.com/apikey）
+2. OpenAI API Key（生圖，需儲值 US$5 + 組織驗證）
+3. 安裝 Obsidian 桌面版（可選）
