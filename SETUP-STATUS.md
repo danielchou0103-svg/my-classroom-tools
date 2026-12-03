@@ -28,6 +28,7 @@
 - OpenCode MCP：`notebooklm`、`obsidian`（18 工具）、`firebase`（19+ 工具）
 - NotebookLM：`danielchou0103@gmail.com` 已登入，可列筆記本、建立與刪除
 - NotebookLM 匯出資料夾：`C:\Users\Daniel.Chou\Documents\NotebookLM\`
+- Obsidian 桌面版 1.15.1 已安裝，已開啟 vault：`C:\Users\Daniel.Chou\Documents\secondbrain`
 - Obsidian vault：`C:\Users\Daniel.Chou\Documents\secondbrain`
 - 每週知識重整排程：每週日 09:17（`aut_23c5243aa001c1xhdfoz3GJYUL`）
 - 工作模式：`C:\Users\Daniel.Chou\Documents\my-classroom-tools`
@@ -44,4 +45,3 @@
 ## 待完成（需手動）
 
 1. OpenAI API Key（生圖，需儲值 US$5 + 組織驗證）
-2. 安裝 Obsidian 桌面版（可選）
