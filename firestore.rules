@@ -1,0 +1,16 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // 測試用公開白名單：只適合課堂 demo，不可用於正式學生資料或長期公開服務。
+    // 之後新增工具時，在這裡加更多 match 區塊。
+    match /wordcloud_words/{document} {
+      allow read, write: if true;
+    }
+
+    // 其他集合預設禁止存取
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

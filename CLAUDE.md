@@ -11,9 +11,9 @@
 
 ## 工作桌 + 三個家
 - 📋 工作桌：`C:\Users\Daniel.Chou\Documents\my-classroom-tools\`
-- 🐙 GitHub repo：（登入後建立）
+- 🐙 GitHub repo：`danielchou0103-svg/my-classroom-tools`（https://github.com/danielchou0103-svg/my-classroom-tools）
 - 📘 Obsidian 駕駛艙：`secondbrain/my-classroom-tools/工作筆記.md`
-- 🔥 Firebase 專案：（待建立）
+- 🔥 Firebase 專案：`my-teaching-tools-49aca`（Firestore 已啟用、白名單規則已部署）
 
 ## 工具清單
 （之後加新工具時會自動更新）
